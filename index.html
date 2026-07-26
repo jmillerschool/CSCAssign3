@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gargoyle Geckos</title>
+
+        <!-- connect the js and the css -->
+        <link rel = "stylesheet" href="style.css">
+        <script src="script.js" defer></script>          
+    </head>
+
+    <body>
+        <header>
+            <h1> Names of Gargoyle Geckos</h1>
+        </header>
+
+        <main>
+            <h2>Add Gargoyle Gecko Names:</h2>
+
+            <label for = "txtGGName">Gargoyle Name: </label>
+            <input type = "text" id = "txtGGName" name = "txtGGName">
+
+            <div class = "buttons">
+                <button onclick="addGGName()">Add Gargoyle Name</button>                
+                <button onclick="clearGGName()">Reset List</button>
+            </div>
+
+            <div id = "divName">
+
+            </div>
+            
+            
+        </main>   
+        
+    </body>
+</html>
